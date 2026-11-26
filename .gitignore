@@ -1,0 +1,38 @@
+# Python virtual environment
+backend/venv/
+venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Node & Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+node_modules/
+.next/
+out/
+*.log
+
+# Backend data and generated media
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/outputs/*
+!backend/data/outputs/.gitkeep
+backend/data/reports/*
+!backend/data/reports/.gitkeep
+backend/data/*.db
+backend/data/*.db-journal
+*.pt
+
+# OS & Local Environment
+.env
+.env.local
+.DS_Store
+Thumbs.db
